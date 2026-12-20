@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail
+T01,Normal input,All required fields present,All rows checked,PASS
+T02,Missing input field,Missing field identified,Missing value detected,PASS
+T03,Non-numeric value,Non-numeric value identified,Non-numeric value detected,PASS

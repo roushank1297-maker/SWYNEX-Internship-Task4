@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,Valid sensor data processed,24 rows processed successfully,PASS,output-evidence.png
+T02,Missing input field,Missing field identified,Empty required field detected,PASS,validation-evidence.png
+T03,Constraint violation,Invalid sensor value identified,Non-numeric value detected,PASS,validation-evidence.png
